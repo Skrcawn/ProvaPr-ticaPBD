@@ -1,0 +1,25 @@
+Otimização e Estrutura do Banco de Dados
+
+1. Índices:
+- Índices podem ser criados nas colunas mais utilizadas em consultas, como nome e chaves estrangeiras.
+
+Exemplos:
+CREATE INDEX idx_aluno_nome ON aluno(nome);
+CREATE INDEX idx_disciplina_nome ON disciplina(nome);
+CREATE INDEX idx_matricula_aluno ON matricula(id_aluno);
+
+2. Integridade Referencial:
+- Uso de FOREIGN KEY para garantir consistência dos dados entre as tabelas.
+
+3. Redução de Redundância:
+- Estrutura normalizada evita duplicação desnecessária de dados.
+
+4. Performance:
+- Uso de JOINs bem estruturados.
+- Índices melhoram a velocidade das consultas.
+
+5. Escalabilidade:
+- O modelo permite expansão futura, como inclusão de novos cursos, disciplinas e relatórios.
+
+Conclusão:
+O banco foi projetado para garantir desempenho, integridade e facilidade de manutenção.

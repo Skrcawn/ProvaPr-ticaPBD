@@ -1,0 +1,18 @@
+Normalização do Banco de Dados
+
+O banco de dados foi estruturado seguindo as três primeiras formas normais:
+
+1ª Forma Normal (1FN):
+- Não existem atributos multivalorados.
+- Todos os campos possuem valores atômicos.
+
+2ª Forma Normal (2FN):
+- Não há dependências parciais.
+- A tabela MATRICULA possui chave composta e todos os atributos dependem totalmente dela.
+
+3ª Forma Normal (3FN):
+- Não há dependências transitivas.
+- Informações como dados de professor e turma estão separadas em suas próprias tabelas.
+
+Conclusão:
+O banco está na 3ª Forma Normal (3FN), garantindo organização e evitando redundâncias.
